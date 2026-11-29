@@ -6,7 +6,7 @@ I am as always very thankful for the dedicated reverse engineers at the Tales of
 
 ## AI Disclosure
 
-I did not use AI for this tool, but some of the code includes backported fixes from Berseria.  I used AI (Claude, attached to ghidra) as a debugger / decompiler to help me debug persistent errors in my Berseria tool, and I wrote the code to fix those errors.
+I used AI (Claude, attached to ghidra) as a debugger / decompiler to help me debug persistent errors, and I wrote the code to fix those errors.
 
 ## Requirements:
 1. Python 3.10 and newer is required for use of these scripts.  It is free from the Microsoft Store, for Windows users.  For Linux users, please consult your distro.
